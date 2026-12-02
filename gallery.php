@@ -186,7 +186,8 @@ class PlgContentGallery extends CMSPlugin implements SubscriberInterface
         if ($this->galleryCountArticles === 0) {
             // Include the gallery's CSS and JS files once in the head of the page
             $head = array();
-            $document = Factory::getApplication()->getDocument();
+            $app = Factory::getApplication();
+            $document = method_exists($app, 'getDocument') ? $app->getDocument() : null;
             $head[] = '<link rel="stylesheet" href="'.$this->_live_site.'/plugins/content/gallery/plugin_gallery/photoswipe.css" type="text/css" media="screen" />';
             $head[] = '<link rel="stylesheet" href="'.$this->_live_site.'/plugins/content/gallery/plugin_gallery/gallery.css" type="text/css" media="screen" />';
             $head[] = '<script type="text/javascript" src="'.$this->_live_site.'/plugins/content/gallery/plugin_gallery/photoswipe.umd.min.js"></script>';
