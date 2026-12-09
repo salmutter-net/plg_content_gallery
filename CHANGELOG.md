@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2
+- Declare $_params property (PHP 8.2+ dynamic property deprecation)
+
 ## 1.0.0
 - Upgrade PhotoSwipe 4 → 5.4.4 (UMD core + lightbox, no more skin/DOM template files)
 - Responsive images: `srcset`/`sizes` on thumbnails and `data-pswp-srcset`/`data-pswp-sizes` in the lightbox view
