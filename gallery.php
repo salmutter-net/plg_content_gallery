@@ -27,7 +27,7 @@ class PlgContentGallery extends CMSPlugin implements SubscriberInterface
     protected $_live_site;
     protected $_rootfolder;
     protected $_images_dir;
-    protected  = [];
+    protected $_params = [];
     public $imageTransformer = false;
 
     // Request-scoped counters (replace the old $_SESSION usage)

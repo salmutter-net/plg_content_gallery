@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3
+- Fix syntax error introduced in 1.0.2 (do not use 1.0.2)
+
 ## 1.0.2
 - Declare $_params property (PHP 8.2+ dynamic property deprecation)
 
